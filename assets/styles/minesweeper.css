@@ -1,0 +1,99 @@
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+* {
+    font-size: 16px;
+}
+
+:root {
+    --bg: #085750;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    background-color: oklch(from var(--bg) calc(l * 1.3) calc(c * 3) h);
+    align-items: center;
+    gap: 1vw;
+    margin-block: 1vw;
+}
+
+#settings {
+    width: fit-content;
+    height: auto;
+}
+
+#board-wrapper {
+    display: flex;
+    flex-direction: column;
+    padding: 0.5vw;
+    background-color: oklch(from white calc(l * .75) calc(c * 3) h);
+}
+
+#board-info {
+    display: flex;
+    justify-content: space-between;
+    padding-block: 0.5vw;
+}
+
+#reset {
+    padding-inline: 0.5vw;
+}
+
+span.info {
+    text-align: center;
+    align-content: center;
+    color: oklch(from teal calc(l * .5) c h);
+    background-color: rgb(216, 216, 216);
+    border-color: black;
+    padding-inline: 0.5vw;
+    padding-block: 0.5vw;
+}
+
+.info-wrapper {
+    display: flex;
+    flex-direction: column;
+}
+
+#remaining {
+    color: red;
+    background-color: black;
+}
+
+#timer {
+}
+
+#board {
+    display: flex;
+    flex-direction: column;
+    border: 0.1vw solid;
+}
+
+.row {
+    display: flex;
+}
+
+.cell {
+    width: 2.5vw;
+    height: 2.5vw;
+    background-color: grey;
+    text-align: center;
+    align-content: center;
+    border: 0.1vw solid;
+}
+
+#controls-wrapper {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5vw;
+    align-items: center;
+}
+
+#controls {
+    display: flex;
+    justify-content: space-between;
+}
+
